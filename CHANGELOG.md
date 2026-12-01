@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [1.0.8] - 2026-11-08
 
+- Added a config option to immediately unlock and upgrade all of the mod's aspects.
+  
 ## [1.0.7] - 2026-11-08
 
 - Balance: Summons are now teleported to the cast location.
