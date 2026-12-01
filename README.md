@@ -42,7 +42,7 @@ Adding 2 new Weapon Aspects themed around the Gathering Tools
 
 ## Config
 
-- AutoUnlockEverything - Immediately unlock and upgrade all Tools aspects regardless of the normal conditions. Careful this is irreversible for the save.
+- AutoUnlockEverything - Immediately unlock and upgrade all Tools aspects regardless of the normal conditions. Unlocking the weapon is still required for use. Careful this is irreversible for the save.
 
 ## Installation
 
