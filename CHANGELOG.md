@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.9] - 2026-12-01
+
 ## [1.0.8] - 2026-11-08
 
 - Added a config option to immediately unlock and upgrade all of the mod's aspects.
@@ -450,7 +452,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - First version of the mod!
 
-[unreleased]: https://github.com/Tal-lev/Tools_of_the_Trade/compare/1.0.8...HEAD
+[unreleased]: https://github.com/Tal-lev/Tools_of_the_Trade/compare/1.0.9...HEAD
+[1.0.9]: https://github.com/Tal-lev/Tools_of_the_Trade/compare/1.0.8...1.0.9
 [1.0.8]: https://github.com/Tal-lev/Tools_of_the_Trade/compare/1.0.7...1.0.8
 [1.0.7]: https://github.com/Tal-lev/Tools_of_the_Trade/compare/1.0.6...1.0.7
 [1.0.6]: https://github.com/Tal-lev/Tools_of_the_Trade/compare/1.0.6...1.0.6
