@@ -40,6 +40,10 @@ Adding 2 new Weapon Aspects themed around the Gathering Tools
   <img src="https://media.githubusercontent.com/media/Tal-lev/Tools_of_the_Trade/refs/heads/main/images/KirbyMel.png" alt="PonyDressList" width="70%">
 </div>
 
+## Config
+
+- AutoUnlockEverything - Immediately unlock and upgrade all Tools aspects regardless of the normal conditions. Careful this is irreversible for the save.
+
 ## Installation
 
 Use r2modman by ebkr from Thunderstore or GitHub.
