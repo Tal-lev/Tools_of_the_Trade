@@ -1552,6 +1552,29 @@ function mod.KirbyAddArmor(weaponData, functionArgs, triggerArgs)
 	end
 end
 
+--Config Insta Unlock All Aspects
+modutil.mod.Path.Wrap("DoPatches", function( baseFunc) 
+	if game.GameState ~= nil then
+        if config.AutoUnlockEverything then
+            GameState.WorldUpgrades.WorldUpgradeWeaponUpgradeSystem = true
+            local AspectToUnlock = 
+			{
+				"ShovelRaiseDeadNecroMel","TabletofPeaceKirbyMel",
+
+				"ShovelRaiseDeadNecroMel2", "ShovelRaiseDeadNecroMel3", "ShovelRaiseDeadNecroMel4", "ShovelRaiseDeadNecroMel5",
+				"TabletofPeaceKirbyMel2", "TabletofPeaceKirbyMel3", "TabletofPeaceKirbyMel4", "TabletofPeaceKirbyMel5",
+			}
+            for _, upgradeName in ipairs ( AspectToUnlock ) do
+				GameState.WeaponsUnlocked[upgradeName] = true
+				UnlockWorldUpgrade( upgradeName )
+            end	
+            print("AspectYoungMel: Permanently unlocked all Aspects !")
+        end
+    end
+	--if CurrentRun
+	return baseFunc()
+end)
+
 modutil.mod.Path.Wrap("LeaveRoom", function(base, currentRun, exitDoor)
 	if HeroHasTrait("ShovelRaiseDeadNecroMel") then
 		local trait = GetHeroTrait("ShovelRaiseDeadNecroMel")
@@ -2360,6 +2383,9 @@ modutil.once_loaded.game(function()
 	}
 
 	--OverwriteTableKeys( TraitSetData.Aspects.LobAmmoBoostAspect, TabletofPeaceKirbyMel)
+	TraitSetData.Aspects.ShovelRaiseDeadNecroMel = ShovelRaiseDeadNecroMel
+	TraitSetData.Aspects.TabletofPeaceKirbyMel = TabletofPeaceKirbyMel
+	
 	TraitData.ShovelRaiseDeadNecroMel = ShovelRaiseDeadNecroMel
 	TraitData.TabletofPeaceKirbyMel = TabletofPeaceKirbyMel
 
